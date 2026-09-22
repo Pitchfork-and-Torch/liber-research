@@ -1,3 +1,9 @@
+## Last status (2026-09-22 ET)
+
+- Sexagesimal 256-byte block non-rune uses (magic/inflate/XOR-ANEND/AES/RSA-self), pass 1. NULL_ATTACK.
+- Pixel section-art geometry as numeric key, pass 1. NULL_ATTACK.
+- Mayfly GP-primes-as-step sibling on onion 23-26, pass 1. NULL_ATTACK.
+
 # Liber Primus research
 
 This is a hypothesis lab, not a solve.
@@ -88,3 +94,7 @@ Skipped on purpose (not copied here):
 ## License
 
 MIT. Copyright (c) 2026 Pitchfork-and-Torch.
+
+| [notes/mayfly-gp-primes-step-pass1.md](notes/mayfly-gp-primes-step-pass1.md) | Mayfly GP-primes-as-step on onion 23-26. NULL_ATTACK. |
+| [notes/pixel-section-art-geometry-pass1.md](notes/pixel-section-art-geometry-pass1.md) | Pixel section-art geometry as numeric key. NULL_ATTACK. |
+| [notes/sexagesimal-block-nonrune-pass1.md](notes/sexagesimal-block-nonrune-pass1.md) | Sexagesimal 256-byte block non-rune uses. NULL_ATTACK. |
