@@ -13,6 +13,11 @@ INSTAR:
 - https://github.com/Pitchfork-and-Torch/instar
 - https://instar.jonbailey.xyz/
 
+Night archive of the desks (hypothesis only):
+
+- https://folio.jonbailey.xyz/
+- https://github.com/Pitchfork-and-Torch/folio
+
 ## Last status (2026-09-17 ET)
 
 - Branches binary-fork / L-R half-merge on onion 8-14, pass 1. NULL_ATTACK.
