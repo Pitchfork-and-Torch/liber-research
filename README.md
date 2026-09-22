@@ -13,8 +13,9 @@ INSTAR:
 - https://github.com/Pitchfork-and-Torch/instar
 - https://instar.jonbailey.xyz/
 
-## Last status (2026-09-17 ET)
+## Last status (2026-09-22 ET)
 
+- Spiral-Branches spiral/ring-order on onion 40-53, pass 1. NULL_ATTACK.
 - Branches binary-fork / L-R half-merge on onion 8-14, pass 1. NULL_ATTACK.
 - Spirals spiral-order / ring-order on onion 3-7, pass 1. NULL_ATTACK.
 - Wing-and-Tree leaf-order / branch-order on onion 27-32, pass 1. NULL_ATTACK.
@@ -84,6 +85,7 @@ Skipped on purpose (not copied here):
 | [notes/wing-tree-leaf-order-pass1.md](notes/wing-tree-leaf-order-pass1.md) | Wing-and-Tree leaf-order / branch-order on onion 27-32, pass 1. NULL_ATTACK. |
 | [notes/spirals-order-pass1.md](notes/spirals-order-pass1.md) | Spirals spiral-order / ring-order on onion 3-7, pass 1. NULL_ATTACK. |
 | [notes/branches-fork-order-pass1.md](notes/branches-fork-order-pass1.md) | Branches binary-fork / L-R half-merge on onion 8-14, pass 1. NULL_ATTACK. |
+| [notes/spiral-branches-order-pass1.md](notes/spiral-branches-order-pass1.md) | Spiral-Branches spiral/ring-order on onion 40-53, pass 1. NULL_ATTACK. |
 
 ## License
 
