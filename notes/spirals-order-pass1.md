@@ -1,8 +1,8 @@
 # Liber Primus Spirals spiral-order pass 1 (onion 3-7)
 
 Date: 2026-09-17 (America/New_York).
-Source: public Liber Primus rune transcription (`liber-primus-rtkd.txt` on the cook box; scream314 / rtkd delimiters). Full rune dump is not in this repo.
-Parser/constants: standard 29-rune Gematria Primus, rebuilt in an ephemeral desk script (not committed; README forbids attack scripts).
+Source: public Liber Primus rune transcription (`liber-primus-rtkd.txt`, local copy; scream314 / rtkd delimiters). Full rune dump is not in this repo.
+Parser/constants: standard 29-rune Gematria Primus, rebuilt in an ephemeral local script (not committed; README forbids attack scripts).
 Method family: **spiral-order / ring-order reading transposition** on the Spirals section (onion 3-7). Motivated by the section art (spiral marginalia), not by Mobius, sexagesimal, Mayfly, Wing-and-Tree, or cross-height rail. The rule is a page-layout reading order, not a substitution key.
 
 Not Mobius direction-reversal (burned, `notes/mobius-direction-reversal-pass1.md`). Not sexagesimal block as key or transposition (burned, `notes/sexagesimal-block-*-pass1.md`). Not Mayfly GP-direction (burned, `notes/mayfly-numbers-direction-pass1.md`). Not cross-height rail on 0-2 (burned, `notes/cross-height-rail-pass1.md`). Not Wing-and-Tree leaf-order (burned, `notes/wing-tree-leaf-order-pass1.md`). Not regular columnar, not Vigenere/Beaufort DJUBEI, not running-key/autokey, not totient/An End, not outguess, not Playfair. None of those were rerun.
@@ -101,4 +101,4 @@ On onion 3-7, reading the Spirals section as a clockwise / counter-clockwise / c
 ## Paths
 
 - Note: `notes/spirals-order-pass1.md`
-- Desk summary JSON (cook box only, not in repo): spiral trial rollup used to fill the tables above
+- Summary JSON (local only, not in repo): spiral trial rollup used to fill the tables above

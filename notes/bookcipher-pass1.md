@@ -1,7 +1,6 @@
 # Liber Primus book-cipher pass 1
 
 Date: 2026-08-14 (America/New_York)
-Worker: executor subagent
 Source: public Liber Primus rune transcription (scream314/rtkd; cicadasolvers.com). Full rune dump is not in this repo. No other crib file.
 Honesty rail: no claimed solve unless calibration replays A WARNING, WELCOME, AN END, PARABLE
 and a book-cipher then yields a 29-rune IOC lift **and** new 3301-style English.

@@ -1,9 +1,9 @@
 # Liber Primus - zkdecrypto-lite pass 1 (homophonic)
 
 Date: 2026-08-14 16:35 EDT
-Worker: Liber Cook executor (Linux box only)
+Machine: Linux only.
 Honesty rail: no fake solve. No public post. No homophonic solver written here.
-Steward: zkdecrypto / ahomophonic only.
+Scope: zkdecrypto / ahomophonic only.
 
 ---
 
@@ -19,7 +19,7 @@ Used the official Google Code export of **zkdecrypto-lite** (Dan Umanovskis CLI 
 | License | GPL-2.0 |
 | Commit | `652611d98ade82dfc95d1726f60d4153c15dd718` |
 | Commit subject | Removing logging |
-| Author | Daniels Umanovskis \<daniels.umanovskis@gmail.com\> |
+| Author | Daniels Umanovskis |
 | Commit date | 2013-07-09 16:52:50 +0200 |
 
 Also cloned (not used for the attack run):
@@ -85,7 +85,7 @@ That is the Zodiac 408 plaintext (I LIKE KILLING PEOPLE...) with the usual lefto
 
 ## Calibration (hard stop)
 
-Plaintext came from existing desk parsers only (`lp_analyze.parse_pages` / `page_runes` / `to_latin`; `liber-transposition-pass1.py` atbash / Vigenere DIVINITY / totient). C/K U/V as the desk already prints. No recook of burned families.
+Plaintext came from existing local parsers only (`lp_analyze.parse_pages` / `page_runes` / `to_latin`; `liber-transposition-pass1.py` atbash / Vigenere DIVINITY / totient). C/K U/V as those parsers already print. No rerun of burned families.
 
 Known-good recoveries (sanity, not a new find):
 
@@ -100,7 +100,7 @@ Encoder (not a solver): multiple ciphertext symbols per A-Z letter, allocated fr
 
 ### Attempt 1 - WELCOME pages[1]+[2] (586 letters, 62 symbols)
 
-Rejected as a pass/fail oracle. The desk Vigenere recovers the WELCOME opening and the later "A REAL LAW UNTO YOURSELF / EACH INTELLIGENCE IS HOLY", but the middle is the already-burned YOUR INNOCENCE region (n-gram mush under this key). A 120s lite run scored 49246 and printed English-ish mush with **no title**. That is a bad test vector, not a solver failure.
+Rejected as a pass/fail oracle. The local Vigenere recovers the WELCOME opening and the later "A REAL LAW UNTO YOURSELF / EACH INTELLIGENCE IS HOLY", but the middle is the already-burned YOUR INNOCENCE region (n-gram mush under this key). A 120s lite run scored 49246 and printed English-ish mush with **no title**. That is a bad test vector, not a solver failure.
 
 ### Attempt 2 - full A WARNING + full PARABLE (299 letters, 49 symbols)
 
@@ -128,7 +128,7 @@ Titles **AWARNNG** and **PARABLE** are readable. Body is the known GP spelling (
 
 After calibration passed: one 120s run. No second try.
 
-Stream: rtkd rune pages from first `SHEOGMIAF` (`parse_pages[15]`, onion LP2-0) through the page before AN END (`parse_pages[69]`). 55 rtkd pages (desk already noted rtkd vs onion can be off-by-one; one LP2 image is missing or merged). **12956 runes, 29 symbols, IOC 0.03448.** Matches the brief.
+Stream: rtkd rune pages from first `SHEOGMIAF` (`parse_pages[15]`, onion LP2-0) through the page before AN END (`parse_pages[69]`). 55 rtkd pages (an earlier pass already noted rtkd vs onion can be off-by-one; one LP2 image is missing or merged). **12956 runes, 29 symbols, IOC 0.03448.** Matches the brief.
 
 Map: GP index 0..28 -> `A`-`Z` plus `1`,`2`,`3`. One ASCII symbol per rune. File: `box-only LP2 mapping file (not in this repo)`.
 

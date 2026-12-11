@@ -1,8 +1,8 @@
 # Liber Primus Branches binary-fork pass 1 (onion 8-14)
 
 Date: 2026-09-17 (America/New_York).
-Source: public Liber Primus rune transcription (`liber-primus-rtkd.txt` on the cook box; scream314 / rtkd delimiters). Full rune dump is not in this repo.
-Parser/constants: standard 29-rune Gematria Primus, rebuilt in an ephemeral desk script (not committed; README forbids attack scripts).
+Source: public Liber Primus rune transcription (`liber-primus-rtkd.txt`, local copy; scream314 / rtkd delimiters). Full rune dump is not in this repo.
+Parser/constants: standard 29-rune Gematria Primus, rebuilt in an ephemeral local script (not committed; README forbids attack scripts).
 Method family: **binary-fork / L-R half-merge / heap-tree path** transposition on the Branches section (onion 8-14). Motivated by the section art (branch / fork marginalia), not by Mobius, sexagesimal, Mayfly, Wing-and-Tree leaf-order, Spirals spiral-order, or cross-height rail. The rule is a page-layout fork read, not a substitution key.
 
 Not Mobius direction-reversal (burned, `notes/mobius-direction-reversal-pass1.md`). Not sexagesimal block as key or transposition (burned, `notes/sexagesimal-block-*-pass1.md`). Not Mayfly GP-direction (burned, `notes/mayfly-numbers-direction-pass1.md`). Not cross-height rail on 0-2 (burned, `notes/cross-height-rail-pass1.md`). Not Wing-and-Tree leaf-order on 27-32 (burned, `notes/wing-tree-leaf-order-pass1.md`). Not Spirals spiral/ring on 3-7 (burned, `notes/spirals-order-pass1.md`). Not regular columnar, not Vigenere/Beaufort DJUBEI, not running-key/autokey, not totient/An End, not outguess, not Playfair. None of those were rerun.

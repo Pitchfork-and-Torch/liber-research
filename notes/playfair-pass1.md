@@ -2,7 +2,7 @@
 
 Date: 2026-08-14 18:52 EDT
 Source: public Liber Primus rune transcription (scream314/rtkd; cicadasolvers.com). Full rune dump is not in this repo.
-Parser/constants: reused from `box-only desk parser (not in this repo)` (`GP`, `LATIN`, `R2I`, `RUNESET`, `parse_pages`, `page_runes`, `ioc`, `to_latin`). Atbash / Vigenere / totient match `box-only columnar runner (not in this repo)`.
+Parser/constants: reused from `box-only local parser (not in this repo)` (`GP`, `LATIN`, `R2I`, `RUNESET`, `parse_pages`, `page_runes`, `ioc`, `to_latin`). Atbash / Vigenere / totient match `box-only columnar runner (not in this repo)`.
 Method family: **Playfair, two-square (horizontal and vertical), four-square only**.
 Not outguess. Not book-index. Not running-key. Not periodic Vigenere. Not columnar. Not word-unit. Not acrostic. Not homophonic/zkdecrypto. Not SHA-512. Not YOUR INNOCENCE. No sexagesimal, no line-acrostic, no hash grind. No public post. No INSTAR paste of LP pages.
 
@@ -184,7 +184,7 @@ Top IOC26 (heads are mush):
 
 Calibration passed (parser replay True; engine self-test 50/50, titles readable on synthetic A WARNING and PARABLE). One pass on LP2 0-55 (12956 runes, IOC 0.03448). 29-lane 220 trials, IOC max **0.03693** (no lift to 0.06; readable=0). 26-lane 220 trials, IOC26 max **0.05861**, which is a drop from the expanded baseline 0.06874, not a lift. No 3301-style English sentence. The only extra cribs are COAN/KOAN 4-grams. Isolated THE/OF are TH-rune collisions. Score-only mush is FAIL. DJUBEI stays a ciphertext 6-gram; pairing glues or splits it by offset and is not a decrypt.
 
-Do not recook this family with a longer crib list. Do not treat a lone 4-gram or isolated THE/OF as a solve. Do not invent a 5x5 collapse that drops runes and call it the same pass. Do not treat Latin-26 IOC near 0.06 as English (the raw expansion is already 0.06874). Do not paste LP pages or claimed plaintext to INSTAR.
+Do not rerun this family with a longer crib list. Do not treat a lone 4-gram or isolated THE/OF as a solve. Do not invent a 5x5 collapse that drops runes and call it the same pass. Do not treat Latin-26 IOC near 0.06 as English (the raw expansion is already 0.06874). Do not paste LP pages or claimed plaintext to INSTAR.
 
 No public post.
 

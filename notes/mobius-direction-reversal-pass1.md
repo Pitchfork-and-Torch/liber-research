@@ -2,7 +2,7 @@
 
 Date: 2026-09-12 (America/New_York). Gauntlet cycle 3.
 Source: public Liber Primus rune transcription, fetched fresh for this pass from two independent public copies (rtkd master transcription with `%` page and `/` line delimiters; scream314 `liber_primus.md`). Full rune dump is not in this repo.
-Parser/constants: standard 29-rune Gematria Primus, rebuilt in an ephemeral desk script (not committed; README forbids attack scripts). Atbash / Vigenere / totient replays match the earlier passes in this repo.
+Parser/constants: standard 29-rune Gematria Primus, rebuilt in an ephemeral local script (not committed; README forbids attack scripts). Atbash / Vigenere / totient replays match the earlier passes in this repo.
 Method family: **section-wide direction-reversal transposition** on the Mobius section (onion 15-22) read as one ciphertext. The marginalia hint is taken literally: a Mobius strip has one side and a half twist, so the family is "reverse the reading direction somewhere" - whole stream, per page, per line, per word, at a midpoint, in blocks, or as a half-twist interleave. Readout is direct Gematria after the permutation.
 Not rail-fence (height-measured rail on 0-2 is already NULL_ATTACK, 2026-09-12). Not regular columnar (burned in `notes/transposition-pass1.md`). Not Vigenere/Beaufort DJUBEI, not running-key/autokey, not totient/An End, not outguess, not pad/hash-chain, not Playfair. None of those were rerun.
 
@@ -10,9 +10,9 @@ Honesty rail: no claimed solve unless the parser first replays A WARNING, WELCOM
 
 ## Alignment
 
-rtkd parses to **72 rune pages**. The first page starting `SHEOGMIAF` is rune-page 15 = onion 0. Onion 15-22 are therefore rune-pages 30-37. Heads and lengths against the Steward box extract:
+rtkd parses to **72 rune pages**. The first page starting `SHEOGMIAF` is rune-page 15 = onion 0. Onion 15-22 are therefore rune-pages 30-37. Heads and lengths against an earlier local extract:
 
-| onion | rtkd page | n | lines | words | head (rtkd) | Steward head | match |
+| onion | rtkd page | n | lines | words | head (rtkd) | earlier head | match |
 |---|---|---|---|---|---|---|---|
 | 15 | 30 | 159 | 8 | 42 | `FULMAEAYOEALUNGNCU` | `FULMAEAYOEALUINGNCU` | yes (see note) |
 | 16 | 31 | 267 | 12 | 69 | `EDAAETOEAEEAXCEATOD` | `EDAAETOEAEEAXCEATOD` | yes |
@@ -23,7 +23,7 @@ rtkd parses to **72 rune pages**. The first page starting `SHEOGMIAF` is rune-pa
 | 21 | 36 | 273 | 12 | 60 | `CAEEADCGOIEONOEGYCT` | `CAEEADCGOIEONOEGYCT` | yes |
 | 22 | 37 | 131 | 6 | 32 | `NGMIGJGCOTHETHJYFT` | `INGMIGJGCOTHETHJYFT` | yes (see note) |
 
-Note: the only text difference is the rune ᛝ glossed `ING` in the Steward heads and `NG` here. Same rune, same index 21. Not a transcription disagreement.
+Note: the only text difference is the rune ᛝ glossed `ING` in the earlier heads and `NG` here. Same rune, same index 21. Not a transcription disagreement.
 
 Cross-check: scream314 groups 15-22 as one block and moves the page-15 rubric `FULM AEAYOEA` into its own "15.jpg" section with the number square. Rubric (9 runes) + block (1894 runes) = 1903 runes, **identical rune-for-rune** to the rtkd concatenation of pages 30-37. Two public sources agree, so the ciphertext used below is not invented. **PASS_ALIGN.**
 

@@ -13,6 +13,16 @@ INSTAR:
 - https://github.com/Pitchfork-and-Torch/instar
 - https://instar.jonbailey.xyz/
 
+Project home: https://github.com/Pitchfork-and-Torch/liber-research
+
+## How to use
+
+There is nothing to install and nothing to build. The files in `notes/` are lab notes.
+
+1. Read the status list below. Each named pass is a negative result.
+2. Open the matching note for the method, the calibration check, and why it failed.
+3. Do not treat a note as a new plaintext. LP2 pages 0-55 stay unsolved.
+
 ## Last status (2026-09-17 ET)
 
 - Branches binary-fork / L-R half-merge on onion 8-14, pass 1. NULL_ATTACK.
@@ -41,7 +51,7 @@ encodings are not added.
 ## What this repo does not contain
 
 - Liber Primus page images (no JPEG/PNG uploads).
-- The full rune dump (cite scream314/rtkd and cicadasolvers.com instead).
+- The full rune dump. Cite https://github.com/rtkd/iddqd, https://github.com/scream314/cicada3301, and https://www.cicadasolvers.com/ instead.
 - Onion / magnet / IPFS / Freenet / I2P / GNUnet locator lists.
 - Attack scripts or large JSON dumps.
 - A claimed break of LP2 0-55.

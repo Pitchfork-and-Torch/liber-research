@@ -1,8 +1,8 @@
 # Liber Primus cross-height rail-fence pass 1 (onion 0-2)
 
-Date: 2026-09-17 (America/New_York), desk work archived from gauntlet cycle 2 (2026-09-12).
-Source: public Liber Primus rune transcription (`liber-primus-rtkd.txt` on the cook box; scream314 / rtkd delimiters). Full rune dump and page JPEGs are not in this repo.
-Parser/constants: standard 29-rune Gematria Primus, rebuilt in an ephemeral desk script (not committed; README forbids attack scripts).
+Date: 2026-09-17 (America/New_York), work archived from gauntlet cycle 2 (2026-09-12).
+Source: public Liber Primus rune transcription (`liber-primus-rtkd.txt`, local copy; scream314 / rtkd delimiters). Full rune dump and page JPEGs are not in this repo.
+Parser/constants: standard 29-rune Gematria Primus, rebuilt in an ephemeral local script (not committed; README forbids attack scripts).
 Method family: **height-measured rail-fence** on the Sign-post / Cross section (onion 0-2). Rail count and start-rail are taken from the measured vertical offset of the two patriarchal crosses, not from the already-tried small rails 2/3/4.
 
 Not Mobius direction-reversal (burned, `notes/mobius-direction-reversal-pass1.md`). Not sexagesimal block as key or transposition (burned, `notes/sexagesimal-block-*-pass1.md`). Not Mayfly GP-direction (burned, `notes/mayfly-numbers-direction-pass1.md`). Not regular columnar, not Vigenere/Beaufort DJUBEI, not running-key/autokey, not totient/An End, not outguess, not Playfair. None of those were rerun.
@@ -72,10 +72,10 @@ This family dies if any of the following hold (several already do):
 3. A rail / start taken from that offset yields continuous 3301 English on 0, 1, 2, or 0-2. **Died.** 1924 nulls.
 4. Raw IOC on these pages is ~0.06 (English already sitting in a fence). **Died.** IOC is 1/29, so rail-fence as the *only* layer cannot be the cipher.
 
-What would reopen it: a new independent measurement that the two crosses encode a *different* integer than the ones tested, **and** that integer is a rail of English that also calibrates. Do not recook the same Δ/line_h neighborhood.
+What would reopen it: a new independent measurement that the two crosses encode a *different* integer than the ones tested, **and** that integer is a rail of English that also calibrates. Do not rerun the same Δ/line_h neighborhood.
 
 ## Score
 
 **PASS_CALIB / NULL_ATTACK**
 
-Height-measured rail on onion 0-2 is burned. Do not recook.
+Height-measured rail on onion 0-2 is burned. Do not rerun.

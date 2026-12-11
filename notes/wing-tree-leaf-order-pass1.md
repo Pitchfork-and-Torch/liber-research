@@ -1,8 +1,8 @@
 # Liber Primus Wing-and-Tree leaf-order pass 1 (onion 27-32)
 
 Date: 2026-09-17 (America/New_York).
-Source: public Liber Primus rune transcription (`liber-primus-rtkd.txt` on the cook box; scream314 / rtkd delimiters). Full rune dump is not in this repo.
-Parser/constants: standard 29-rune Gematria Primus, rebuilt in an ephemeral desk script (not committed; README forbids attack scripts).
+Source: public Liber Primus rune transcription (`liber-primus-rtkd.txt`, local copy; scream314 / rtkd delimiters). Full rune dump is not in this repo.
+Parser/constants: standard 29-rune Gematria Primus, rebuilt in an ephemeral local script (not committed; README forbids attack scripts).
 Method family: **leaf-order / branch-order reading transposition** on the Wing and Tree section (onion 27-32). Motivated by the section art (wing panels + tree), not by Mobius, sexagesimal, Mayfly, or cross-height rail. The rule is a page-layout reading order, not a substitution key.
 
 Not Mobius direction-reversal (burned, `notes/mobius-direction-reversal-pass1.md`). Not sexagesimal block as key or transposition (burned, `notes/sexagesimal-block-*-pass1.md`). Not Mayfly GP-direction (burned, `notes/mayfly-numbers-direction-pass1.md`). Not cross-height rail on 0-2 (burned, `notes/cross-height-rail-pass1.md`). Not regular columnar, not Vigenere/Beaufort DJUBEI, not running-key/autokey, not totient/An End, not outguess, not Playfair. None of those were rerun.
@@ -24,7 +24,7 @@ rtkd parses to **72 rune pages**. First page starting `SHEOGMIAF` is rtkd index 
 
 Section stream: **n ≈ 1423**, raw IOC **~0.0344** (1/29 = 0.03448). Flat. **PASS_ALIGN.**
 
-(Exact per-page n/IOC taken from the desk parser on the cook-box rtkd dump; heads are GP-Latin previews of the page starts, not plaintext.)
+(Exact per-page n/IOC taken from a local parser on the local rtkd dump; heads are GP-Latin previews of the page starts, not plaintext.)
 
 ## Calibration
 
@@ -106,4 +106,4 @@ Strict improvements over identity crib count (len >= 5): **0 / 140** non-identit
 
 On onion 27-32, reading with leaf-order / branch-order / panel-interleave / boustrophedon layout transpositions does not yield continuous 3301-style English. Isolated short scraps match random permutation noise. No solve. LP2 0-55 unsolved.
 
-Do not recook this leaf-order grid on 27-32 without a new independent layout measurement that is not one of the modes above.
+Do not rerun this leaf-order grid on 27-32 without a new independent layout measurement that is not one of the modes above.

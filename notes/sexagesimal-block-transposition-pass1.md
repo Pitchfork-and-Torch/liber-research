@@ -2,7 +2,7 @@
 
 Date: 2026-09-17 (America/New_York).
 Source: public Liber Primus rune transcription (rtkd `liber-primus__transcription--master.txt`, fetched fresh). The 256-value sexagesimal block from the same three public copies as the running-key pass: scream314 `assets/2014/stage11/49.txt 50.txt 51.txt` (page numerals), scream314 `stage11/<2014 onion mirror dir>/decimal.txt` (2014 onion listing), rtkd `byte-strings` String 4 (hex). None of these files are added to this repo.
-Parser/constants: standard 29-rune Gematria Primus, rebuilt in an ephemeral desk script (not committed; README forbids attack scripts). Atbash / Vigenere / totient replays match the earlier passes.
+Parser/constants: standard 29-rune Gematria Primus, rebuilt in an ephemeral local script (not committed; README forbids attack scripts). Atbash / Vigenere / totient replays match the earlier passes.
 Method family: **the 256-value block used as a transposition instruction** (column order, cell permutation, skip schedule, 32x8 grid shape) over onion 33-39, scored by **column IOC at block-derived widths (8, 32, 60, 256)**, with a period sweep 2-64 as context. This is the next experiment named at the end of `notes/sexagesimal-block-key-pass1.md`.
 Not additive keying (NULL_ATTACK, PR #3), not Mobius reversal (NULL_ATTACK, PR #2), not plain columnar on the whole stream (FAIL, `notes/transposition-pass1.md`), not outguess, not book-index, not periodic key recovery. None of those were rerun.
 
@@ -153,4 +153,4 @@ Two passes (PR #3 and this one) have now tried the two text-side readings of the
 
 Conclusion for the box: **treat the block as binary key material for something that is not the rune text.** Candidates are outside the scope of this lab's rune work (a 2048-bit RSA object against the 2014 Cicada keys; a key or IV for a payload that has not been located). No third rune-side attack on the block is proposed. Rune-side work on the cuneiform section should move to a different hypothesis or a different section.
 
-No public post. Box files only: `notes/sexagesimal-block-transposition-pass1.md`. Desk parser, attack script, per-cell JSON and the fetched block/transcription copies stayed in the VM and are not committed.
+No public post. Box files only: `notes/sexagesimal-block-transposition-pass1.md`. The parser, attack script, per-cell JSON and the fetched block/transcription copies stayed in the VM and are not committed.
