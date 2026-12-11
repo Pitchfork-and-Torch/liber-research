@@ -2,7 +2,7 @@
 
 Date: 2026-08-14 (America/New_York)
 Source: public Liber Primus rune transcription (scream314/rtkd; cicadasolvers.com). Full rune dump is not in this repo.
-Parser/constants: reused from `box-only desk parser (not in this repo)` (`GP`, `LATIN`, `R2I`, `RUNESET`, `parse_pages`, `page_runes`, `ioc`, `to_latin`) plus totient/Vigenere/Atbash matching `box-only book-cipher helpers (not in this repo)` / `box-only running-key runner (not in this repo)`.
+Parser/constants: reused from `box-only local parser (not in this repo)` (`GP`, `LATIN`, `R2I`, `RUNESET`, `parse_pages`, `page_runes`, `ioc`, `to_latin`) plus totient/Vigenere/Atbash matching `box-only book-cipher helpers (not in this repo)` / `box-only running-key runner (not in this repo)`.
 Method family: periodic Vigenere `p=(c-k) mod 29` and Beaufort `p=(k-c) mod 29` only. Key recovered from English-on-29 frequencies (solved LP1 + AN END + PARABLE rune distribution) and/or a DJUBEI plaintext crib. No Wave 1, no book-index, no SHA-512, no YOUR INNOCENCE pad, no AN END/PARABLE running key.
 
 ## Calibration

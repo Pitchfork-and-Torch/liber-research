@@ -1,8 +1,8 @@
 # Liber Primus Mayfly GP-direction pass 1 (onion 23-26)
 
 Date: 2026-09-17 (America/New_York).
-Source: public Liber Primus rune transcription (`liber-primus-rtkd.txt` on the cook box; scream314 / rtkd delimiters). Full rune dump is not in this repo.
-Parser/constants: standard 29-rune Gematria Primus, rebuilt in an ephemeral desk script (not committed; README forbids attack scripts).
+Source: public Liber Primus rune transcription (`liber-primus-rtkd.txt`, local copy; scream314 / rtkd delimiters). Full rune dump is not in this repo.
+Parser/constants: standard 29-rune Gematria Primus, rebuilt in an ephemeral local script (not committed; README forbids attack scripts).
 Method family: **GP value as reading direction / skip** on the Mayfly section (onion 23-26), taken from the idle leftover "a number rule internal to the unsolved runes (2016: their numbers are the direction)". The section name is only a page bound; the rule is numeric, not entomological metaphor beyond the section cut.
 
 Not Mobius direction-reversal (burned, `notes/mobius-direction-reversal-pass1.md`). Not sexagesimal block as key or transposition (burned, `notes/sexagesimal-block-*-pass1.md`). Not rail on 0-2, not regular columnar, not Vigenere/Beaufort DJUBEI, not running-key/autokey, not totient/An End, not outguess, not Playfair. None of those were rerun.
@@ -99,6 +99,6 @@ Strict improvements over identity crib count: **2 / 80** non-identity cells, bot
 
 On onion 23-26, reading with each rune's Gematria Primus index as a skip, sort key, mul-mod step, sign bit, or differential does not yield continuous 3301-style English. The single `DEATH` crib matches random permutation noise. No solve. LP2 0-55 unsolved.
 
-Idle leftover "numbers are the direction" is **burned for this Mayfly GP-index grid**. Do not recook the same 90 cells.
+Idle leftover "numbers are the direction" is **burned for this Mayfly GP-index grid**. Do not rerun the same 90 cells.
 
-No public post. Desk script and JSON audit stayed on the cook box and are not committed.
+No public post. The script and JSON audit stayed local and are not committed.

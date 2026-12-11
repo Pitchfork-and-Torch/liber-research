@@ -1,7 +1,6 @@
 # Liber Primus word-as-unit book-cipher pass 1
 
 Date: 2026-08-14 (America/New_York)
-Worker: executor subagent
 Source: public Liber Primus rune transcription (scream314/rtkd; cicadasolvers.com). Full rune dump is not in this repo. Linux box only. No public post.
 Honesty rail: no claimed solve. Isolated book words (THE, A, YOU) are contamination.
 Method: each ciphertext *word* (rtkd delimiter `-`) is a coordinate into solved

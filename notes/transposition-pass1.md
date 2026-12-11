@@ -2,7 +2,7 @@
 
 Date: 2026-08-14 (America/New_York)
 Source: public Liber Primus rune transcription (scream314/rtkd; cicadasolvers.com). Full rune dump is not in this repo.
-Parser/constants: reused from `box-only desk parser (not in this repo)` (`GP`, `LATIN`, `R2I`, `RUNESET`, `parse_pages`, `page_runes`, `ioc`, `to_latin`). Atbash / Vigenere / totient match `box-only running-key runner (not in this repo)` and `box-only periodic runner (not in this repo)`.
+Parser/constants: reused from `box-only local parser (not in this repo)` (`GP`, `LATIN`, `R2I`, `RUNESET`, `parse_pages`, `page_runes`, `ioc`, `to_latin`). Atbash / Vigenere / totient match `box-only running-key runner (not in this repo)` and `box-only periodic runner (not in this repo)`.
 Method family: **regular columnar transposition only**. Write-by-rows/read-by-columns and the inverse write-by-columns/read-by-rows, each with column direction LTR/RTL and row direction TTB/BTT (8 variants). Widths 5 through 60 inclusive (56 = traditional LP2 page count is inside that range). Two scopes: the whole unsolved stream as one block, and each unsolved rune page separately.
 Not polyalphabetic. Not Wave 1. Not book-index. Not running-key from AN END/PARABLE. Not periodic Vigenere/Beaufort. Not SHA-512. Not YOUR INNOCENCE pad. Not INSTAR JPEGs. Not a W! column-order brute.
 

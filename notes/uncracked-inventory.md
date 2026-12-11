@@ -1,13 +1,12 @@
 # Cicada 3301 / Liber Primus - uncracked-page work
 Date: 2026-08-14 (America/New_York)
-Worker: executor subagent
 Honesty rail: no claimed solve unless a method first replays A WARNING, WELCOME, AN END, PARABLE and then yields readable 3301-style English. None of the new trials met that bar.
 
 Sources used (local, not uploaded):
 - local liber-archive (page images and rune dump not in this repo)
 - local INSTAR checkout (separate public school; LP pages were not copied into it)
 - liber-archive notes: WHAT-IS-SOLVED.txt, ATTACK-LOG.txt, NEXT-MOVES.txt, 00-START-HERE.txt
-- Archived cloud agent "Unsolved cicada 3301 puzzles" (bc-019ffec2) final: [4,9,4,8] = YOUR INNOCENCE YOUR ILLUSIONS; pads at word 245/1791/2063 differ; 155 Vigenere/totient/hash-chain/autokey/tiled-pad trials NULL. Treated as burned.
+- Archived earlier run "Unsolved cicada 3301 puzzles" final: [4,9,4,8] = YOUR INNOCENCE YOUR ILLUSIONS; pads at word 245/1791/2063 differ; 155 Vigenere/totient/hash-chain/autokey/tiled-pad trials NULL. Treated as burned.
 - Community status: cicadasolvers.com LP2 sections; scream314 / rtkd numbering
 
 INSTAR is a puzzle school. It is not Liber Primus and was not used as a crib source beyond the public fact that molt 7 uses Futhorc sound values, not Gematria Primus.
@@ -190,4 +189,4 @@ Local images used (copied into the box for analysis, not uploaded, not written i
 - LP2 page 1 JPEG (not in this repo)
 - LP2 page 15 JPEG (not in this repo)
 - the public Liber Primus rune transcription (scream314/rtkd; cicadasolvers.com). Full rune dump is not in this repo
-- box-only desk parser / dump / scratch (not in this repo)
+- box-only local parser / dump / scratch (not in this repo)

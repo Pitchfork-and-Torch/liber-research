@@ -2,7 +2,7 @@
 
 Cutoff: published or materially updated since 2026-08-14 00:00 America/New_York (04:00 UTC).
 Scan window: 2026-08-15, ~10:27-10:35 AM ET.
-Scope: public web only. No cipher attack. No public post. Burned families not recooked.
+Scope: public web only. No cipher attack. No public post. Burned families not rerun.
 
 ## What was searched
 

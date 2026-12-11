@@ -3,7 +3,6 @@ Publication note: live hidden-service / magnet / IPFS / I2P locator encodings we
 # AN END 128-hex - Tor2web / CDX pass 1
 
 Date: 2026-08-15 10:42 AM ET
-Worker: executor subagent
 Mode: falsifiable exact-string lookup only. Honest. No fake solve. No public post.
 
 ## Rails kept
@@ -12,11 +11,11 @@ Mode: falsifiable exact-string lookup only. Honest. No fake solve. No public pos
 - Did not brute a hash. Did not grind SHA-512 preimages.
 - Did not reconstruct, guess, or visit `.onion` addresses (live or via a live proxy).
 - Did not claim a Liber page solve.
-- Did not recook burned cipher families.
+- Did not rerun burned cipher families.
 - Did not use the hex as an outguess password.
 - Forum / wiki / pastebin / reddit / GitHub / solver-guide quotes of AN END do **not** count as a hit.
 
-## Hex (desk)
+## Hex
 
 ```
 36367763ab73783c7af284446c59466b4cd653239a311cb7116d4618dee09a8425893dc7500b464fdaf1672d7bef5e891c6e2274568926a49fb4f45132c2a8b4
@@ -76,7 +75,7 @@ Small set. Apex proxy homepages, not live onions, not a subdomain spider.
 | `https://web.archive.org/web/20150206202453id_/http://onion.city/` | **No.** OnionCity search chrome. |
 | `https://web.archive.org/web/20140521214256id_/https://onion.cab/` | **No.** "To the TOR thou go! Tor2Web-Proxy" feature list. |
 | `https://web.archive.org/web/20150801185927id_/http://onion.nu/` | **No.** Gateway page. Lists already-public directory onions as examples. Those live onions were **not** opened. |
-| `https://web.archive.org/web/20151125233958id_/https://www.tor2web.org/` | **No.** Project homepage (`.onion.to` / `.onion.city` / `.onion.cab` instructions). Example host is the well-known [well-known public tor2web demo hostname redacted] demo, not a reconstructed locator. |
+| `https://web.archive.org/web/20151125233958id_/https://www.tor2web.org/` | **No.** Project homepage (`.onion.to` / `.onion.city` / `.onion.cab` instructions). Example host is a well-known public tor2web demo. The hostname is omitted here. It is not a reconstructed locator. |
 
 ### 1.3 archive.org item / full-text search
 
@@ -141,4 +140,4 @@ No HTML or WARC capture in this proxy-archive class was shown to contain the 128
 
 This public Tor2web proxy-archive class is closed for the published AN END 128-hex as page body text. CDX for the class is open (200 + page counts, not 403/empty). CDX for hex-in-URL is empty. archive.org text search is empty. Common Crawl did not yield a hex URL. Web search only finds excluded forum/wiki/guide quotes. No PASS capture (URL + timestamp).
 
-Do not recook this lookup unless a new archive index appears that can search capture bodies, or a named capture is handed over.
+Do not rerun this lookup unless a new archive index appears that can search capture bodies, or a named capture is handed over.
